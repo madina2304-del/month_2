@@ -1,0 +1,7 @@
+lessons/
+
+__pycache__/
+
+*.db
+
+.idea/

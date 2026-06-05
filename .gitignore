@@ -1,0 +1,6 @@
+script*.py
+../.idea/
+month2/.venv/
+__pycache__/
+*.pyc
+Library.db
